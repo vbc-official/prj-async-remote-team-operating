@@ -1,0 +1,17 @@
+{
+  "name": "prj-async-remote-team-operating",
+  "displayName": "Designing Async-First Operating Cadences for Distributed Teams (Thiết kế nhịp vận hành Async-First cho đội ngũ làm việc từ xa)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/prj-async-remote-team-operating",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Designing Async-First Operating Cadences for Distributed Teams | Thiết kế nhịp vận hành Async-First cho đội ngũ làm việc từ xa - Thiết lập chuẩn mực giao tiếp bất đồng bộ ưu tiên văn",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply prj-async-remote-team-operating (Thiết kế nhịp vận hành Async-First cho đội ngũ làm việc từ xa) to my current task",
+    "Validate inputs and checklist for prj-async-remote-team-operating"
+  ]
+}
